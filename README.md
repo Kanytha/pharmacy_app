@@ -20,20 +20,28 @@ Through this project, we worked on implementing the application's core functiona
 
 ## Tech Stack
 
-**Framework:** To be confirmed from the project dependencies.
+### Frontend & Mobile Development
+- Flutter
+- Dart
+- Provider (State Management)
 
-**Programming Language:** To be confirmed.
+### API Integration & Testing
+- HTTP
+- Postman
 
-**Development Tools:** Flutter / Dart (if applicable).
+### Local Storage
+- Shared Preferences
+- Flutter Secure Storage
 
-## Screenshots
+### Additional Packages
+- Image Picker
+- Intl
+- Cupertino Icons
 
-Add screenshots of the application here.
-
-<!-- Example:
-![Home Screen](screenshots/home.png)
-![Login Screen](screenshots/login.png)
--->
+### Development Tools
+- Flutter SDK
+- Dart SDK
+- Visual Studio Code
 
 ## Getting Started
 
