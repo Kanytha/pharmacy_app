@@ -78,7 +78,7 @@ Install the development tools required by the project.
 This project was developed collaboratively by:
 
 - **Kanytha** – Primary contributor, involved in the main application development and implementation of core functionality.
-- **Hout Channmonyroth (Roth)** – Contributed to application development and implementation.
+- **Hout Channmonyroth (kaazumiip)** – Contributed to application development and implementation.
 - **Chhenghong Mol** – Contributed to the project development.
 
 ## Project Information
