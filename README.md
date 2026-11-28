@@ -11,10 +11,14 @@ Through this project, we worked on implementing the application's core functiona
 
 ## Key Features
 
-- **User Interface:** Screens designed to provide a clear and accessible application experience.
-- **Pharmacy Services:** Application features related to pharmacy operations.
-- **Application Functionality:** Implementation of core features and interactions.
-- **Collaborative Development:** Developed through teamwork, with different members contributing to the application.
+- **User Authentication:** Allows users to register, log in, and access their accounts securely.
+- **Medicine Management:** Provides functionality for viewing and managing medicine information.
+- **Medicine Search:** Allows users to search for medicines and find relevant information.
+- **User Profile Management:** Supports viewing and updating personal account information.
+- **Image Selection:** Allows users to select images from their device.
+- **API Integration:** Connects the mobile application with backend services to retrieve and submit data.
+- **Local Data Storage:** Uses local storage to maintain selected application data and preferences.
+- **State Management:** Uses Provider to manage application state and update the UI when data changes.
 
 > Note: Update this section with the exact features implemented in the project.
 
