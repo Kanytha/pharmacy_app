@@ -1,2 +1,77 @@
-# pharmacy_app
-Final Exam Project about "Pharmacy Ordering System"
+
+# Pharmacy App
+
+A collaborative pharmacy application developed to provide a digital solution for pharmacy-related services. The project focuses on building an accessible user experience and implementing application functionality through teamwork.
+
+## Project Overview
+
+The Pharmacy App was developed as a team project to explore mobile application development, application architecture, and practical software engineering concepts.
+
+Through this project, we worked on implementing the application's core functionality, designing user interfaces, and integrating different components to create a functional application.
+
+## Key Features
+
+- **User Interface:** Screens designed to provide a clear and accessible application experience.
+- **Pharmacy Services:** Application features related to pharmacy operations.
+- **Application Functionality:** Implementation of core features and interactions.
+- **Collaborative Development:** Developed through teamwork, with different members contributing to the application.
+
+> Note: Update this section with the exact features implemented in the project.
+
+## Tech Stack
+
+**Framework:** To be confirmed from the project dependencies.
+
+**Programming Language:** To be confirmed.
+
+**Development Tools:** Flutter / Dart (if applicable).
+
+## Screenshots
+
+Add screenshots of the application here.
+
+<!-- Example:
+![Home Screen](screenshots/home.png)
+![Login Screen](screenshots/login.png)
+-->
+
+## Getting Started
+
+### Prerequisites
+
+Install the development tools required by the project.
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Kanytha/pharmacy_app.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd pharmacy_app
+   ```
+
+3. Install the project dependencies according to the framework used.
+
+4. Configure any required backend services or environment variables.
+
+5. Run the application using the appropriate development command.
+
+## Contributors
+
+This project was developed collaboratively by:
+
+- **Kanytha** – Primary contributor, involved in the main application development and implementation of core functionality.
+- **Hout Channmonyroth (Roth)** – Contributed to application development and implementation.
+- **Chhenghong Mol** – Contributed to the project development.
+
+## Project Information
+
+- **Project Name:** Pharmacy App
+- **Repository:** [GitHub](https://github.com/Kanytha/pharmacy_app)
+- **Project Type:** Collaborative Software Development Project
+- **License:** Not specified
